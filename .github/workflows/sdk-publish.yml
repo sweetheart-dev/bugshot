@@ -63,7 +63,7 @@ jobs:
             ```
 
             ### Changes
-            See [CHANGELOG](https://github.com/IISweetHeartII/bugshot/blob/main/packages/sdk/CHANGELOG.md)
+            See [CHANGELOG](https://github.com/sweetheart-dev/bugshot/blob/main/packages/sdk/CHANGELOG.md)
           generate_release_notes: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

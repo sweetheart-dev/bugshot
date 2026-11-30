@@ -476,7 +476,7 @@ Bugshot successfully demonstrates the application of Object-Oriented Programming
 
 - Service Link: https://bugshot.log8.kr
 - Swagger UI: https://bugshot-api.log8.kr/swagger-ui/index.html
-- GitHub: https://github.com/IISweetHeartII/bugshot
+- GitHub: https://github.com/sweetheart-dev/bugshot
 
 ---
 

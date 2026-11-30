@@ -37,7 +37,7 @@ publishing {
             pom {
                 name = 'BugShot Java SDK'
                 description = 'Java SDK for BugShot - Real-time error monitoring'
-                url = 'https://github.com/IISweetHeartII/bugshot'
+                url = 'https://github.com/sweetheart-dev/bugshot'
 
                 licenses {
                     license {
@@ -54,9 +54,9 @@ publishing {
                 }
 
                 scm {
-                    connection = 'scm:git:git://github.com/IISweetHeartII/bugshot.git'
-                    developerConnection = 'scm:git:ssh://github.com/IISweetHeartII/bugshot.git'
-                    url = 'https://github.com/IISweetHeartII/bugshot'
+                    connection = 'scm:git:git://github.com/sweetheart-dev/bugshot.git'
+                    developerConnection = 'scm:git:ssh://github.com/sweetheart-dev/bugshot.git'
+                    url = 'https://github.com/sweetheart-dev/bugshot'
                 }
             }
         }

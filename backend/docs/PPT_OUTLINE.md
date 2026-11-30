@@ -152,7 +152,7 @@
 ## Slide 8: Q&A
 
 **Content:**
-- GitHub: github.com/IISweetHeartII/bugshot
+- GitHub: github.com/sweetheart-dev/bugshot
 - API: bugshot-api.log8.kr/swagger-ui
 - Thank you!
 

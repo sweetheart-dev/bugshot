@@ -12,7 +12,7 @@
 | ---------------------- | ------------------------------------------------- |
 | **대시보드**           | https://bugshot.log8.kr                           |
 | **API 문서 (Swagger)** | https://bugshot-api.log8.kr/swagger-ui/index.html |
-| **GitHub**             | https://github.com/IISweetHeartII/bugshot         |
+| **GitHub**             | https://github.com/sweetheart-dev/bugshot         |
 
 ### 테스트 방법
 
